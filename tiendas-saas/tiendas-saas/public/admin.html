@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Panel de la tienda</title>
+  <link rel="stylesheet" href="../css/catalogo.css">
+  <link rel="stylesheet" href="../css/admin.css">
+</head>
+<body>
+  <main class="pagina">
+    <div class="barra">
+      <h1>Mis productos</h1>
+      <div class="enlaces">
+        <a class="btn secundario enlace" href="tienda.html" target="_blank" rel="noopener">Ver mi tienda</a>
+        <button class="btn secundario" id="salir" type="button">Salir</button>
+      </div>
+    </div>
+
+    <form id="form" class="tarjeta-form" novalidate>
+      <h2 id="titulo-form" style="margin-top:0">Agregar producto</h2>
+      <div class="dos">
+        <div class="campo"><label for="nombre">Nombre</label><input id="nombre" type="text" maxlength="60" required></div>
+        <div class="campo"><label for="precio">Precio (COP)</label><input id="precio" type="number" min="0" step="500" inputmode="numeric" required></div>
+      </div>
+      <div class="dos">
+        <div class="campo"><label for="categoria">Categoría</label><input id="categoria" type="text" maxlength="30" placeholder="Blusas, Vestidos…" required></div>
+        <div class="campo"><label for="disponible">Disponibilidad</label>
+          <select id="disponible"><option value="1">Disponible</option><option value="0">Agotado</option></select></div>
+      </div>
+      <div class="dos">
+        <div class="campo"><label for="tallas">Tallas</label><input id="tallas" type="text" placeholder="S, M, L" required><small>Sepáralas con comas.</small></div>
+        <div class="campo"><label for="colores">Colores</label><input id="colores" type="text" placeholder="Negro, Blanco" required><small>Sepáralos con comas.</small></div>
+      </div>
+      <div class="campo"><label for="descripcion">Descripción</label><textarea id="descripcion" rows="3" maxlength="300"></textarea></div>
+      <div class="campo">
+        <label for="foto">Fotografía</label>
+        <div class="fila-foto">
+          <img id="previa" class="vista-previa" alt="Vista previa de la foto" hidden>
+          <input id="foto" type="file" accept="image/jpeg,image/png,image/webp">
+        </div>
+        <small>JPG, PNG o WebP. Se reduce automáticamente.</small>
+      </div>
+      <p class="error" id="mensaje" role="status"></p>
+      <div class="acciones">
+        <button class="btn" type="submit" id="guardar">Guardar producto</button>
+        <button class="btn secundario" type="button" id="cancelar" hidden>Cancelar edición</button>
+      </div>
+    </form>
+
+    <ul class="lista" id="lista"></ul>
+  </main>
+  <script src="../js/datos-demo.js"></script>
+  <script src="../js/auth.js"></script>
+  <script src="../js/productos.js"></script>
+  <script src="../js/admin.js"></script>
+</body>
+</html>

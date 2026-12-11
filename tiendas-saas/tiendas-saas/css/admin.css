@@ -1,0 +1,27 @@
+.pagina { max-width:960px; margin:0 auto; padding:1.5rem 1.25rem 3rem; }
+.barra { display:flex; justify-content:space-between; align-items:center; gap:1rem; flex-wrap:wrap; margin-bottom:1.5rem; }
+.barra h1 { margin:0; font-size:1.8rem; letter-spacing:-.02em; }
+.barra .enlaces { display:flex; gap:.5rem; }
+.enlace { text-decoration:none; display:inline-block; }
+.tarjeta-form { background:var(--tarjeta); border:1px solid var(--linea); border-radius:var(--radio); padding:1.25rem; }
+.campo { display:grid; gap:.3rem; margin-bottom:1rem; }
+.campo label { font-size:.9rem; color:var(--tinta-suave); }
+.campo small { color:var(--tinta-suave); }
+input[type=text], input[type=email], input[type=password], input[type=number], select, textarea {
+  font:inherit; color:var(--tinta); background:var(--fondo); border:1.5px solid var(--linea); border-radius:10px; padding:.6rem .75rem; width:100%; }
+.dos { display:grid; grid-template-columns:1fr 1fr; gap:1rem; }
+@media (max-width:560px) { .dos { grid-template-columns:1fr; } }
+.vista-previa { width:120px; aspect-ratio:4/5; object-fit:cover; border-radius:10px; border:1px solid var(--linea); background:var(--fondo); }
+.fila-foto { display:flex; gap:1rem; align-items:center; flex-wrap:wrap; }
+.error { color:var(--aviso); min-height:1.4em; margin:.25rem 0 0; }
+.ok { color:var(--acento); }
+.lista { list-style:none; padding:0; margin:1.5rem 0 0; display:grid; gap:.75rem; }
+.fila { display:grid; grid-template-columns:64px 1fr auto; gap:1rem; align-items:center; background:var(--tarjeta); border:1px solid var(--linea); border-radius:var(--radio); padding:.75rem; }
+.fila .mini { width:64px; aspect-ratio:4/5; border-radius:8px; object-fit:cover; display:grid; place-items:center; font-weight:800; color:rgba(255,255,255,.85); font-size:1.5rem; }
+.fila h3 { margin:0; font-size:1rem; }
+.fila p { margin:0; color:var(--tinta-suave); font-size:.9rem; }
+.fila .botones { display:flex; gap:.4rem; flex-wrap:wrap; justify-content:flex-end; }
+.fila .btn { margin:0; padding:.45rem .8rem; }
+.btn.peligro { background:transparent; color:var(--aviso); border:1.5px solid var(--aviso); }
+@media (max-width:560px) { .fila { grid-template-columns:64px 1fr; } .fila .botones { grid-column:1 / -1; justify-content:flex-start; } }
+.login { max-width:400px; margin:12vh auto 0; }
